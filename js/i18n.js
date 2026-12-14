@@ -276,9 +276,9 @@ const FLUID_I18N = {
     donateOpenPaypal: "Open PayPal ↗",
     donateArgRegion: "From Argentina",
     donateArgTitle: "Mercado Pago",
-    donateArgAliasLabel: "Alias MP:",
-    donateArgOwnerLabel: "Account Holder:",
-    donateCopyAlias: "Copy Alias",
+    donateArgSubLabel: "Automatic monthly contribution:",
+    donateArgSubDesc: "Automatically support the development of free & Open Source scientific tools by Ambystoma Technologies every month. Pause or cancel anytime.",
+    donateMpBtn: "💙 Support Monthly via Mercado Pago ↗",
     donateFooterNote: "💡 Thank you for empowering Latin American deep tech and open scientific research.",
     donateCryptoRegion: "Decentralized / Web3",
     donateCryptoTitle: "Cryptocurrency",
@@ -658,9 +658,9 @@ const FLUID_I18N = {
     donateOpenPaypal: "Ir a PayPal ↗",
     donateArgRegion: "Desde Argentina",
     donateArgTitle: "Mercado Pago",
-    donateArgAliasLabel: "Alias MP:",
-    donateArgOwnerLabel: "Titular de la cuenta:",
-    donateCopyAlias: "Copiar Alias",
+    donateArgSubLabel: "Aporte mensual automático:",
+    donateArgSubDesc: "Apoya mes a mes de forma automática el desarrollo de herramientas científicas gratuitas y Open Source de Ambystoma Technologies. Puedes pausar o cancelar cuando quieras.",
+    donateMpBtn: "💙 Aportar mensualmente con Mercado Pago ↗",
     donateFooterNote: "💡 Muchas gracias por apoyar la investigación científica independiente y el desarrollo tecnológico latinoamericano.",
     donateCryptoRegion: "Descentralizado / Web3",
     donateCryptoTitle: "Criptomonedas",
@@ -768,7 +768,7 @@ const FLUID_I18N = {
   }
 };
 
-let currentLang = 'en'; // Por defecto inglés
+let currentLang = 'es'; // Por defecto español
 
 function t(key, params = {}) {
   const dict = FLUID_I18N[currentLang] || FLUID_I18N['es'];
@@ -784,11 +784,14 @@ function t(key, params = {}) {
   return text;
 }
 
-function setLanguage(lang) {
+function setLanguage(lang, savePreference = false) {
   if (!FLUID_I18N[lang]) return;
   currentLang = lang;
   window.currentLang = lang;
-  localStorage.setItem('fluid_sim_lang', lang);
+  document.documentElement.lang = lang;
+  if (savePreference) {
+    localStorage.setItem('fluid_sim_lang_v2', lang);
+  }
 
   // Actualizar clases de botones de idioma
   const btnEn = document.getElementById('btn-lang-en');

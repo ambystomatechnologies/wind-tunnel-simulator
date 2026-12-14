@@ -589,6 +589,19 @@ html, body {
   box-shadow: 0 6px 18px rgba(2, 132, 199, 0.4) !important;
 }
 
+.donate-modal-card .btn-donate-mp-link {
+  background: linear-gradient(135deg, #00B1EA 0%, #0089C7 100%) !important;
+  border: 1px solid #38bdf8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 14px rgba(0, 177, 234, 0.3) !important;
+  font-weight: 700 !important;
+}
+
+.donate-modal-card .btn-donate-mp-link:hover {
+  background: linear-gradient(135deg, #009EE3 0%, #0073A8 100%) !important;
+  box-shadow: 0 6px 20px rgba(0, 177, 234, 0.48) !important;
+}
+
 .donate-modal-card .donate-crypto-tabs {
   display: flex !important;
   gap: 0.4rem !important;

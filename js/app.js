@@ -10,9 +10,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const sim = new FluidCanvasController(canvasElement);
   window.sim = sim;
 
-  // Idioma inicial guardado o detección (por defecto inglés 'en')
-  const savedLang = localStorage.getItem('fluid_sim_lang') || 'en';
-  window.setLanguage(savedLang);
+  // Idioma inicial guardado o detección (por defecto español 'es')
+  const savedLang = localStorage.getItem('fluid_sim_lang_v2') === 'en' ? 'en' : 'es';
+  window.setLanguage(savedLang, false);
 
   // --- ELEMENTOS DE LA INTERFAZ ---
 
@@ -2470,7 +2470,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function showSuccess() {
       btnElement.classList.add('copied');
       const textSpan = btnElement.querySelector('span');
-      const lang = localStorage.getItem('fluid_sim_lang') || 'es';
+      const lang = window.currentLang || localStorage.getItem('fluid_sim_lang_v2') || 'es';
       const okMsg = (typeof t === 'function' ? t('donateCopied') : null) || (lang === 'en' ? 'Copied! ✓' : '¡Copiado! ✓');
       if (textSpan) textSpan.textContent = successMsg || okMsg;
       setTimeout(() => {
