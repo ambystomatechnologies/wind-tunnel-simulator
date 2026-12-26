@@ -459,6 +459,7 @@ html, body {
   display: flex !important;
   align-items: center !important;
   gap: 0.85rem !important;
+  min-height: 46px !important;
 }
 
 .donate-modal-card .donate-card-crypto .donate-card-header {
@@ -524,6 +525,18 @@ html, body {
   gap: 0.35rem !important;
 }
 
+.donate-modal-card .donate-card-paypal .donate-info-box,
+.donate-modal-card .donate-card-mp .donate-info-box {
+  flex: 1 !important;
+}
+
+.donate-modal-card .donate-info-note {
+  font-size: 0.78rem !important;
+  color: #94a3b8 !important;
+  line-height: 1.45 !important;
+  margin: 0.2rem 0 0 !important;
+}
+
 .donate-modal-card .donate-info-label {
   font-size: 0.72rem !important;
   color: #94a3b8 !important;
@@ -544,6 +557,7 @@ html, body {
   display: flex !important;
   gap: 0.65rem !important;
   margin-top: auto !important;
+  flex-wrap: wrap !important;
 }
 
 .donate-modal-card .btn-donate-action {
@@ -551,14 +565,15 @@ html, body {
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  gap: 0.45rem !important;
-  padding: 0.6rem 0.85rem !important;
+  gap: 0.4rem !important;
+  padding: 0.6rem 0.65rem !important;
   border-radius: 0.6rem !important;
-  font-size: 0.82rem !important;
+  font-size: 0.8rem !important;
   font-weight: 600 !important;
   font-family: inherit !important;
   cursor: pointer !important;
   text-decoration: none !important;
+  white-space: nowrap !important;
   transition: all 0.2s ease !important;
   border: 1px solid rgba(255, 255, 255, 0.14) !important;
   background: rgba(255, 255, 255, 0.06) !important;
