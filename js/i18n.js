@@ -1,14 +1,14 @@
 /**
- * Simulador de Mecánica de Fluidos y Túnel Aerodinámico 2D - Ambystoma Technologies
- * i18n.js - Diccionario Bilingüe Internacional (Inglés por defecto, Español seleccionable)
+ * Simulador de Túnel de Viento - Ambystoma Technologies
+ * i18n.js - Diccionario Bilingüe Internacional (Español por defecto, Inglés seleccionable)
  */
 
 const FLUID_I18N = {
   en: {
     // Meta & Header
-    pageTitle: "2D Fluid & Wind Tunnel Simulator · Ambystoma Studio · Real-Time Physics",
-    pageDesc: "Interactive 2D fluid mechanics and wind tunnel simulator with Navier-Stokes solver, deformable NACA airfoils, real-time drag & lift, vorticity, and streamline smoke. 100% free by Ambystoma Technologies.",
-    brandTitle: "2D Fluid & Wind Tunnel Simulator <span>Ambystoma Studio</span>",
+    pageTitle: "Wind Tunnel Simulator · Ambystoma Studio · Real-Time Physics",
+    pageDesc: "Interactive 2D wind tunnel simulator with Navier-Stokes solver, deformable NACA airfoils, real-time drag & lift, vorticity, and streamline smoke. 100% free by Ambystoma Technologies.",
+    brandTitle: "Wind Tunnel Simulator <span>Ambystoma Studio</span>",
     brandDesc: "Real-Time Navier-Stokes, Hydrodynamic Drag, Lift & Deformable Shapes",
     btnAbout: "About",
     btnAboutTitle: "About this fluid simulator and physics engine",
@@ -212,14 +212,14 @@ const FLUID_I18N = {
     statusCoords: "X: {x} m, Y: {y} m",
 
     // Modal About
-    aboutModalTitle: "About 2D Fluid & Wind Tunnel Simulator",
+    aboutModalTitle: "About Wind Tunnel Simulator",
     aboutDevBadge: "Computational Fluid Dynamics · Ambystoma Technologies",
-    aboutDevDesc: "Interactive real-time fluid mechanics and wind tunnel simulation suite.",
+    aboutDevDesc: "Interactive real-time wind tunnel and fluid dynamics simulation suite.",
     aboutAuthorCitationTitle: "🖋️ Author & Tool Citation",
     aboutAuthorRoleBadge: "Author & Developer",
-    aboutAuthorText: "This interactive fluid mechanics and wind tunnel simulation suite was conceived, designed, and developed by <strong>Brandon Antonio Segura Torres</strong> CEO & Founder of <strong>Ambystoma Technologies</strong>.",
+    aboutAuthorText: "This interactive wind tunnel and fluid dynamics simulation suite was conceived, designed, and developed by <strong>Brandon Antonio Segura Torres</strong> CEO & Founder of <strong>Ambystoma Technologies</strong>.",
     aboutCitationPrompt: "If you use this simulator in scientific research, academic publications, engineering theses, or educational demos, please cite the tool as follows:",
-    aboutCitationText: "Segura Torres, B. A. (2026). 2D Fluid Dynamics & Wind Tunnel Simulator [Computational software]. Ambystoma Technologies. https://ambystomatechnologies.github.io/",
+    aboutCitationText: "Segura Torres, B. A. (2026). Wind Tunnel Simulator [Computational software]. Ambystoma Technologies. https://ambystomatechnologies.com/",
     aboutBtnCopyCitation: "Copy Citation",
     aboutPhysicsTitle: "🔬 Physics Engine Highlights",
     aboutPhysics1: "Full 2D Incompressible Navier-Stokes solver with Chorin-Helmholtz pressure projection.",
@@ -390,9 +390,9 @@ const FLUID_I18N = {
 
   es: {
     // Meta & Encabezado
-    pageTitle: "Simulador de Fluidos y Túnel de Viento 2D · Ambystoma Studio · Física en Tiempo Real",
-    pageDesc: "Simulador interactivo 2D de mecánica de fluidos y túnel aerodinámico con solver Navier-Stokes, perfiles NACA deformables, cálculo en tiempo real de sustentación, arrastre y vórtices. 100% gratuito por Ambystoma Technologies.",
-    brandTitle: "Simulador de Fluidos y Túnel 2D <span>Ambystoma Studio</span>",
+    pageTitle: "Simulador de Túnel de Viento · Ambystoma Studio · Física en Tiempo Real",
+    pageDesc: "Simulador de túnel de viento 2D en tiempo real con solver Navier-Stokes, perfiles NACA deformables, cálculo instantáneo de sustentación, arrastre y vórtices. 100% gratuito por Ambystoma Technologies.",
+    brandTitle: "Simulador de Túnel de Viento <span>Ambystoma Studio</span>",
     brandDesc: "Navier-Stokes en Tiempo Real, Resistencia Hidrodinámica, Sustentación y Formas Deformables",
     btnAbout: "Acerca de",
     btnAboutTitle: "Acerca de este simulador de fluidos y motor físico",
@@ -597,14 +597,14 @@ const FLUID_I18N = {
     statusCoords: "X: {x} m, Y: {y} m",
 
     // Modal Acerca de
-    aboutModalTitle: "Acerca del Simulador de Fluidos 2D",
+    aboutModalTitle: "Acerca del Simulador de Túnel de Viento",
     aboutDevBadge: "Dinámica de Fluidos Computacional · Ambystoma Technologies",
-    aboutDevDesc: "Suite interactiva de mecánica de fluidos y túnel de viento en tiempo real.",
+    aboutDevDesc: "Suite interactiva de túnel de viento y dinámica de fluidos en tiempo real.",
     aboutAuthorCitationTitle: "🖋️ Autoría y Citación de la Herramienta",
     aboutAuthorRoleBadge: "Autor y Desarrollador",
-    aboutAuthorText: "Esta herramienta interactiva de dinámica de fluidos y túnel de viento ha sido concebida, desarrollada y mantenida por <strong>Brandon Antonio Segura Torres</strong> CEO & Fundador de <strong>Ambystoma Technologies</strong>.",
+    aboutAuthorText: "Este simulador de túnel de viento y dinámica de fluidos ha sido concebido, desarrollado y mantenido por <strong>Brandon Antonio Segura Torres</strong> CEO & Fundador de <strong>Ambystoma Technologies</strong>.",
     aboutCitationPrompt: "Si utilizas este simulador para investigaciones académicas, publicaciones científicas, proyectos de ingeniería o divulgación técnica, por favor cita la herramienta de la siguiente manera:",
-    aboutCitationText: "Segura Torres, B. A. (2026). Simulador 2D de Fluidos y Túnel de Viento Interactivo [Software computacional]. Ambystoma Technologies. https://ambystomatechnologies.github.io/",
+    aboutCitationText: "Segura Torres, B. A. (2026). Simulador de Túnel de Viento [Software computacional]. Ambystoma Technologies. https://ambystomatechnologies.com/",
     aboutBtnCopyCitation: "Copiar Cita",
     aboutPhysicsTitle: "🔬 Aspectos Técnicos del Motor Físico",
     aboutPhysics1: "Resolución bidimensional completa de Navier-Stokes incompresible con proyección de presión.",
